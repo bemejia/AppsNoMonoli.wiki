@@ -1,1 +1,5 @@
-Welcome to the AppsNoMonoli wiki!
+Integrantes:
+* Alejandro Figueroa
+* Beatriz Mejia 
+* Juan Camilo Ramirez
+* Crhistian Suarez
