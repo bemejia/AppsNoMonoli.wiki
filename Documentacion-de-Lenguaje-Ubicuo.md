@@ -1,5 +1,6 @@
 Link a Flujos AS_IS y TO_BE
-[Documentación Lenguaje Ubicuo](https://miro.com/app/board/uXjVNxzyHFk=/)
+<br>
+Link a Miro de Documentación: [Documentación Lenguaje Ubicuo](https://miro.com/app/board/uXjVNxzyHFk=/)
 
 # Imagenes de los Flujos
 ## Convencion
